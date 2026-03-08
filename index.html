@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día de la Mujer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="container" id="main-container">
+        <div class="card" id="greeting-card">
+            <h1 class="title">¡Feliz Día de la Mujer!</h1>
+            <p class="subtitle">Una pequeña sorpresa para las mujeres de mi vida.</p>
+            
+            <div class="input-group">
+                <input type="text" id="name-input" placeholder="Escribe tu nombre aquí..." autocomplete="off">
+                <button id="submit-btn" aria-label="Descubrir mensaje">Descubrir</button>
+            </div>
+            <p id="error-msg" class="error-msg"></p>
+        </div>
+
+        <div class="card hidden" id="message-card">
+            <h2 id="role-title" class="role-title"></h2>
+            <h1 id="person-name" class="person-name"></h1>
+            <p id="personal-message" class="personal-message"></p>
+            <button id="back-btn" class="secondary-btn" aria-label="Volver atrás">Volver</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
